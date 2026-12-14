@@ -1,0 +1,16 @@
+{
+  "name": "Slow Set",
+  "short_name": "Slow Set",
+  "description": "Slow strength training log: weight and time under load.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#E6E2DA",
+  "theme_color": "#E6E2DA",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
